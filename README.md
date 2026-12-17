@@ -99,5 +99,6 @@ Note: In a row-wise sorted matrix, each row is sorted in itself, i.e. for any i,
 
 ℹ️ For any query/doubt/suggestion or anything else, you can create an issue.
 
-<p align="right"><b>Thank You</b></p>
-<pre align="right">⎬coded by⎨ ⌘‣ <a href="https://github.com/mr-mudgal">Mr. Mudgal</a></pre>
+---
+<p align="center">Thank You</p>
+<pre align="center">⎬coded by⎨ ⌘‣ <a href="https://github.com/mr-mudgal" style="color: green; text-decoration: none">Mr. Mudgal</a> | <a href="https://linkedin.com/in/mr-mudgal" style="color: green; text-decoration: none">LinkedIn</a><br>Code with Intent;<br>Ship with Reliability.</pre>
